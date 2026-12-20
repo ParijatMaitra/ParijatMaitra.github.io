@@ -5,7 +5,7 @@ permalink: /
 author_profile: true
 ---
 
-I am a third-year PhD candidate in Economics at the Institute for International Economic Studies (IIES), Stockholm University. My research is situated at the intersection of development, and labour economics with a particular focus on *climate change adaptation and resilience*, *health*, *human capital*, and *gender-based violence*. I currently work on research projects in Spain, Chile, Sweden, and Ethiopia.
+I am a third-year PhD candidate in Economics at the Institute for International Economic Studies (IIES), Stockholm University. My research is situated at the intersection of development and labour economics with a particular focus on *climate change adaptation and resilience*, *health*, *human capital*, and *gender-based violence*. I currently work on research projects in Spain, Chile, Sweden, and Ethiopia.
 
 I am supervised by [Jakob Svensson](https://www.jakobsvensson.com/)  (main supervisor), [Tessa Bold](https://www.tessabold.com/) (co-supervisor; development), and [Jósef Sigurdsson](https://www.josefsigurdsson.com/) (co-supervisor; labour).
 
